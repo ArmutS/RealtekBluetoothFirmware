@@ -36,7 +36,6 @@ firmware loader. Keep a known-working EFI available for rollback.
 ## Credits
 
 - [OpenIntelWireless/IntelBluetoothFirmware](https://github.com/OpenIntelWireless/IntelBluetoothFirmware)
-- [torvalds/linux](https://github.com/torvalds/linux)
 - [acidanthera/BrcmPatchRAM](https://github.com/acidanthera/BrcmPatchRAM)
 - [bennetzakaria/RTLBluetoothFirmware](https://github.com/bennetzakaria/RTLBluetoothFirmware)
   for the external-controller handoff reference; the transport and firmware
